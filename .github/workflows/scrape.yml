@@ -1,10 +1,6 @@
 name: Napi update
 
 on:
-  schedule:
-    - cron: '10 17 * * *'
-      timezone: "Europe/Budapest"
-
   workflow_dispatch:
 
 concurrency:
